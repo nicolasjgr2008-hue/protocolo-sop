@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Protocolo SOP 21 Dias — Equilibre Seus Hormônios e Acabe com o Inchaço</title>
+  <meta name="description" content="O protocolo anti-inflamatório completo para mulheres com SOP. Reduza o inchaço, regule os hormônios e recupere sua energia em 21 dias. Por apenas R$38,90."/>
+  <meta property="og:title" content="Protocolo SOP 21 Dias — Para Mulheres que Estão Cansadas de Lutar Contra o Próprio Corpo"/>
+  <meta property="og:description" content="Guia anti-inflamatório + 6 bônus exclusivos para mulheres com Síndrome do Ovário Policístico. Acesso imediato por R$38,90."/>
+  <meta property="og:type" content="website"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Product","name":"Protocolo SOP 21 Dias","description":"Guia anti-inflamatório completo para mulheres com SOP","offers":{"@type":"Offer","price":"38.90","priceCurrency":"BRL","availability":"https://schema.org/InStock"}}
+  </script>
+<style>
+/* ── RESET & BASE ── */
+:root{
+  --burg:#7B2D4E;
+  --burg2:#5A1F38;
+  --burg3:#3D1227;
+  --rose:#C45C82;
+  --rosel:#F8E4EE;
+  --rosem:#E8B4C8;
+  --roseb:#D4789A;
+  --white:#FFFFFF;
+  --dark:#111827;
+  --gray:#6B7280;
+  --gray2:#9CA3AF;
+  --light:#F9FAFB;
+  --green:#15803D;
+  --greenl:#DCFCE7;
+  --greenm:#86EFAC;
+  --amber:#92400E;
+  --amberl:#FEF3C7;
+  --amberm:#FDE68A;
+  --cta:#C0392B;
+  --cta2:#991B1B;
+  --blue:#1D4ED8;
+  --bluel:#EFF6FF;
+  --shadow-sm:0 1px 3px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.05);
+  --shadow-md:0 4px 16px rgba(0,0,0,.08),0 2px 8px rgba(0,0,0,.05);
+  --shadow-lg:0 10px 40px rgba(0,0,0,.12),0 4px 16px rgba(0,0,0,.08);
+  --shadow-xl:0 20px 60px rgba(0,0,0,.15),0 8px 24px rgba(0,0,0,.1);
+  --radius-sm:8px;
+  --radius-md:14px;
+  --radius-lg:20px;
+  --radius-xl:28px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{font-size:16px;scroll-behavior:smooth}
+body{
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  color:var(--dark);background:#fff;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ── UTILITÁRIOS ── */
+.container{max-width:680px;margin:0 auto;padding:0 20px}
+.text-center{text-align:center}
+.section-label{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.7rem;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--rose);margin-bottom:12px;
+}
+.section-label::before,.section-label::after{
+  content:'';flex:1;height:1px;background:var(--rosem);width:20px;
+}
+
+/* ── ANIMAÇÕES ── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-24px);transition:opacity .55s ease,transform .55s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-scale{opacity:0;transform:scale(.94);transition:opacity .55s ease,transform .55s ease}
+.reveal-scale.visible{opacity:1;transform:scale(1)}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.d4{transition-delay:.32s}.d5{transition-delay:.40s}
+
+/* ── BARRA DE LEITURA ── */
+#progress-bar{
+  position:fixed;top:0;left:0;height:3px;width:0%;
+  background:linear-gradient(90deg,var(--rose),var(--burg),var(--rose));
+  background-size:200%;
+  z-index:9999;transition:width .1s linear;
+  animation:shimmer 2s linear infinite;
+}
+@keyframes shimmer{0%{background-position:0%}100%{background-position:200%}}
+
+/* ── MINI HEADER STICKY ── */
+#mini-header{
+  position:fixed;top:0;left:0;right:0;
+  background:rgba(61,18,39,.97);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  padding:10px 20px;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;z-index:998;
+  transform:translateY(-100%);
+  transition:transform .3s cubic-bezier(.4,0,.2,1);
+  box-shadow:0 2px 20px rgba(0,0,0,.3);
+}
+#mini-header.visible{transform:translateY(0)}
+#mini-header .mh-left{display:flex;align-items:center;gap:10px;min-width:0}
+#mini-header .mh-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:#4ADE80;flex-shrink:0;
+  animation:blink 1.5s ease-in-out infinite;
+}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
+#mini-header span{
+  color:rgba(255,255,255,.92);font-size:.82rem;font-weight:600;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+#mini-header a{
+  background:linear-gradient(135deg,#E74C3C,var(--cta));
+  color:#fff;font-size:.8rem;font-weight:700;
+  text-decoration:none;padding:8px 18px;
+  border-radius:var(--radius-sm);white-space:nowrap;flex-shrink:0;
+  transition:transform .15s,box-shadow .15s;
+  box-shadow:0 2px 8px rgba(192,57,43,.4);
+}
+#mini-header a:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(192,57,43,.5)}
+
+/* ── NOTIFICAÇÃO DE COMPRA ── */
+#buy-notif{
+  position:fixed;bottom:90px;left:16px;
+  background:#fff;border-radius:var(--radius-md);
+  box-shadow:var(--shadow-xl);
+  padding:12px 16px;
+  display:flex;align-items:center;gap:10px;
+  z-index:996;max-width:280px;
+  transform:translateX(-120%);
+  transition:transform .4s cubic-bezier(.34,1.56,.64,1);
+}
+#buy-notif.show{transform:translateX(0)}
+.bn-avatar{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--rosel);display:flex;align-items:center;
+  justify-content:center;font-size:1.1rem;flex-shrink:0;
+}
+.bn-text{font-size:.78rem;line-height:1.4;color:var(--dark)}
+.bn-text strong{display:block;font-weight:700;font-size:.82rem}
+.bn-text span{color:var(--gray);font-size:.72rem}
+.bn-close{
+  position:absolute;top:6px;right:8px;
+  background:none;border:none;cursor:pointer;
+  color:var(--gray2);font-size:.9rem;line-height:1;padding:2px;
+}
+
+/* ── BOTÃO CTA ── */
+.btn-cta{
+  display:block;width:100%;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#E74C3C 0%,#C0392B 100%);
+  color:#fff;font-size:1.05rem;font-weight:800;
+  text-decoration:none;text-align:center;
+  padding:18px 24px;border-radius:var(--radius-md);
+  box-shadow:0 6px 24px rgba(192,57,43,.35),0 0 0 0 rgba(192,57,43,.2);
+  transition:transform .15s,box-shadow .15s;
+  line-height:1.3;border:none;cursor:pointer;letter-spacing:.01em;
+}
+.btn-cta:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 36px rgba(192,57,43,.45),0 0 0 0 rgba(192,57,43,.2);
+}
+.btn-cta:active{transform:translateY(0)}
+.btn-cta small{display:block;font-size:.74rem;font-weight:500;opacity:.88;margin-top:5px}
+.btn-cta.pulse{animation:pulse-cta 2.8s ease-in-out infinite}
+@keyframes pulse-cta{
+  0%,100%{box-shadow:0 6px 24px rgba(192,57,43,.35),0 0 0 0 rgba(192,57,43,.15)}
+  50%{box-shadow:0 8px 32px rgba(192,57,43,.5),0 0 0 10px rgba(192,57,43,.0)}
+}
+.ripple{
+  position:absolute;border-radius:50%;
+  background:rgba(255,255,255,.3);
+  transform:scale(0);animation:ripple-anim .55s linear;pointer-events:none;
+}
+@keyframes ripple-anim{to{transform:scale(4);opacity:0}}
+
+/* ── STICKY BAR MOBILE ── */
+#sticky-bar{
+  position:fixed;bottom:0;left:0;right:0;
+  background:var(--burg3);
+  padding:10px 16px 14px;
+  box-shadow:0 -4px 24px rgba(0,0,0,.25);
+  z-index:997;display:none;
+  transform:translateY(100%);transition:transform .35s ease;
+  border-top:1px solid rgba(255,255,255,.1);
+}
+#sticky-bar.visible{transform:translateY(0)}
+#sticky-bar a{
+  display:block;
+  background:linear-gradient(135deg,#E74C3C,var(--cta));
+  color:#fff;font-size:.98rem;font-weight:800;
+  text-decoration:none;text-align:center;
+  padding:13px;border-radius:var(--radius-sm);
+  box-shadow:0 4px 16px rgba(192,57,43,.3);
+}
+#sticky-bar p{color:rgba(255,255,255,.6);font-size:.68rem;text-align:center;margin-top:5px}
+
+/* ══════════════════════════════════════
+   HERO
+══════════════════════════════════════ */
+.hero{
+  background:linear-gradient(155deg,var(--burg3) 0%,var(--burg2) 40%,var(--burg) 75%,#A0496A 100%);
+  padding:60px 0 80px;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;
+  top:-120px;right:-120px;
+  width:480px;height:480px;border-radius:50%;
+  background:radial-gradient(circle,rgba(196,92,130,.15) 0%,transparent 70%);
+}
+.hero::after{
+  content:'';position:absolute;bottom:-1px;left:0;right:0;height:56px;
+  background:#fff;clip-path:ellipse(54% 100% at 50% 100%);
+}
+
+/* Social proof inline no hero */
+.hero-social-proof{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:40px;padding:7px 14px;
+  margin-bottom:20px;
+  animation:fadeInDown .6s ease .1s both;
+}
+@keyframes fadeInDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+.hero-sp-avatars{display:flex}
+.hero-sp-avatars span{
+  width:26px;height:26px;border-radius:50%;
+  border:2px solid rgba(255,255,255,.5);
+  background:var(--rosem);display:flex;align-items:center;
+  justify-content:center;font-size:.75rem;
+  margin-left:-8px;
+}
+.hero-sp-avatars span:first-child{margin-left:0}
+.hero-sp-text{font-size:.75rem;color:rgba(255,255,255,.9);font-weight:600}
+.hero-sp-stars{color:#FBBF24;font-size:.7rem;letter-spacing:.05em}
+
+.hero-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.15);color:#fff;
+  font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  padding:5px 14px;border-radius:20px;margin-bottom:18px;
+  border:1px solid rgba(255,255,255,.25);
+  animation:fadeInDown .6s ease .15s both;
+}
+
+.hero h1{
+  font-size:clamp(1.6rem,6.5vw,2.55rem);
+  font-weight:900;color:#fff;line-height:1.15;
+  margin-bottom:16px;letter-spacing:-.02em;
+  animation:slideUp .7s ease .2s both;
+}
+.hero h1 em{font-style:normal;color:var(--rosem)}
+.hero h1 mark{
+  background:none;color:var(--rosem);
+  text-decoration:underline;text-decoration-color:rgba(232,180,200,.4);
+  text-underline-offset:4px;
+}
+.hero-sub{
+  font-size:1rem;color:rgba(255,255,255,.85);
+  line-height:1.7;margin-bottom:28px;font-weight:400;
+  animation:slideUp .7s ease .3s both;
+}
+@keyframes slideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+
+.hero-pills{
+  display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;
+  animation:slideUp .7s ease .35s both;
+}
+.hero-pill{
+  display:inline-flex;align-items:center;gap:5px;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:4px 12px;
+  font-size:.75rem;color:rgba(255,255,255,.9);font-weight:500;
+}
+
+.hero-price-box{
+  background:rgba(255,255,255,.1);
+  border:1.5px solid rgba(255,255,255,.2);
+  border-radius:var(--radius-lg);padding:18px 20px;margin-bottom:22px;
+  text-align:center;animation:slideUp .7s ease .4s both;
+  backdrop-filter:blur(8px);
+}
+.hero-price-de{font-size:.82rem;color:rgba(255,255,255,.55);text-decoration:line-through;margin-bottom:2px}
+.hero-price-por{font-size:2.6rem;font-weight:900;color:#fff;line-height:1;letter-spacing:-.03em}
+.hero-price-por span{font-size:1.1rem;font-weight:700;vertical-align:top;margin-top:10px;display:inline-block}
+.hero-price-por em{font-size:1rem;font-weight:500;font-style:normal;opacity:.75}
+.hero-price-note{font-size:.72rem;color:rgba(255,255,255,.6);margin-top:6px}
+
+.hero .btn-cta{animation:slideUp .7s ease .5s both;font-size:1.1rem}
+.hero-trust{
+  display:flex;align-items:center;justify-content:center;
+  flex-wrap:wrap;gap:16px;margin-top:14px;
+  animation:slideUp .7s ease .6s both;
+}
+.hero-trust-item{
+  display:flex;align-items:center;gap:5px;
+  font-size:.75rem;color:rgba(255,255,255,.7);
+}
+.hero-trust-item svg{flex-shrink:0;opacity:.8}
+
+/* ══════════════════════════════════════
+   PROVA SOCIAL BAR
+══════════════════════════════════════ */
+.social-bar{
+  background:var(--burg);padding:14px 0;
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.social-bar-inner{
+  display:flex;align-items:center;justify-content:center;
+  flex-wrap:wrap;gap:20px;
+}
+.sb-item{
+  display:flex;align-items:center;gap:7px;
+  font-size:.8rem;font-weight:600;color:rgba(255,255,255,.9);
+  white-space:nowrap;
+}
+.sb-item .icon{font-size:1rem}
+.sb-divider{width:1px;height:20px;background:rgba(255,255,255,.2)}
+
+/* ══════════════════════════════════════
+   COUNTDOWN
+══════════════════════════════════════ */
+.section-countdown{
+  background:var(--amberl);border-bottom:2px solid var(--amberm);
+  padding:14px 0;
+}
+.countdown-inner{
+  display:flex;align-items:center;justify-content:center;
+  gap:12px;flex-wrap:wrap;
+}
+.cd-text{font-size:.85rem;font-weight:700;color:var(--amber)}
+.cd-units{display:flex;gap:6px}
+.cd-unit{text-align:center}
+.cd-num{
+  background:var(--amber);color:#fff;
+  font-size:1.1rem;font-weight:900;
+  border-radius:6px;padding:4px 10px;min-width:36px;
+  display:block;line-height:1.2;font-variant-numeric:tabular-nums;
+}
+.cd-label{font-size:.58rem;font-weight:600;color:var(--amber);text-transform:uppercase;letter-spacing:.06em;margin-top:3px}
+.cd-sep{font-size:1.2rem;font-weight:900;color:var(--amber);line-height:2.2}
+
+/* ══════════════════════════════════════
+   DOR — CHECKLIST
+══════════════════════════════════════ */
+.section-dor{padding:56px 0 48px;background:#fff}
+.section-dor h2{
+  font-size:clamp(1.35rem,5vw,1.9rem);font-weight:800;
+  color:var(--dark);line-height:1.2;margin-bottom:8px;letter-spacing:-.02em;
+}
+.section-dor .intro{font-size:.95rem;color:var(--gray);line-height:1.7;margin-bottom:24px}
+
+.pain-list{
+  background:linear-gradient(135deg,var(--rosel),#FFF0F5);
+  border-radius:var(--radius-lg);padding:4px;margin-bottom:20px;
+  border:1.5px solid var(--rosem);
+}
+.pain-item{
+  display:flex;align-items:flex-start;gap:12px;
+  padding:13px 14px;border-radius:calc(var(--radius-lg) - 6px);
+  font-size:.95rem;color:var(--dark);line-height:1.5;
+  cursor:pointer;user-select:none;
+  transition:background .18s;
+}
+.pain-item+.pain-item{border-top:1px solid rgba(232,180,200,.4)}
+.pain-item:hover{background:rgba(196,92,130,.07)}
+.pain-dot{
+  width:26px;height:26px;min-width:26px;
+  border:2px solid var(--rose);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  margin-top:1px;transition:all .2s;flex-shrink:0;
+  background:#fff;
+}
+.pain-item.checked .pain-dot{
+  background:var(--burg);border-color:var(--burg);
+  transform:scale(1.08);
+  box-shadow:0 0 0 4px rgba(123,45,78,.12);
+}
+.pain-item.checked .pain-dot::after{content:'✓';color:#fff;font-size:.75rem;font-weight:700}
+.pain-item.checked span{color:var(--burg);font-weight:600}
+
+.dor-counter{
+  background:linear-gradient(135deg,var(--burg),var(--rose));
+  color:#fff;border-radius:var(--radius-md);
+  padding:18px 20px;margin-bottom:16px;text-align:center;
+  display:none;animation:slideUp .4s ease;
+  box-shadow:0 8px 24px rgba(123,45,78,.25);
+}
+.dor-counter .count-num{font-size:2.4rem;font-weight:900;display:block;line-height:1;letter-spacing:-.03em}
+.dor-counter .count-label{font-size:.8rem;opacity:.82;margin-top:4px}
+.dor-counter .count-msg{font-size:.9rem;margin-top:10px;opacity:.92;line-height:1.5;font-weight:500}
+
+.dor-destaque{
+  background:linear-gradient(135deg,var(--burg),var(--burg2));
+  border-radius:var(--radius-lg);padding:24px 20px;
+  color:#fff;font-size:.95rem;line-height:1.7;font-weight:400;text-align:center;
+  box-shadow:var(--shadow-md);
+}
+.dor-destaque strong{font-size:1.05rem;display:block;margin-bottom:8px;font-weight:800}
+
+/* ══════════════════════════════════════
+   COMO FUNCIONA
+══════════════════════════════════════ */
+.section-como{padding:56px 0 48px;background:var(--light)}
+.section-como h2{
+  font-size:clamp(1.35rem,5vw,1.9rem);font-weight:800;
+  color:var(--dark);line-height:1.2;margin-bottom:8px;letter-spacing:-.02em;text-align:center;
+}
+.section-como .como-sub{
+  font-size:.95rem;color:var(--gray);line-height:1.65;
+  text-align:center;margin-bottom:32px;
+}
+
+.steps-grid{display:flex;flex-direction:column;gap:0}
+.step-item{
+  display:flex;gap:16px;padding:20px 0;
+  position:relative;
+}
+.step-item:not(:last-child)::after{
+  content:'';
+  position:absolute;left:19px;top:56px;bottom:0;
+  width:2px;background:linear-gradient(180deg,var(--rosem),transparent);
+}
+.step-num{
+  width:40px;height:40px;min-width:40px;
+  background:linear-gradient(135deg,var(--burg),var(--rose));
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.88rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(123,45,78,.3);flex-shrink:0;
+  position:relative;z-index:1;
+}
+.step-content h3{
+  font-size:.98rem;font-weight:700;color:var(--dark);
+  margin-bottom:5px;line-height:1.3;
+}
+.step-content p{font-size:.88rem;color:var(--gray);line-height:1.6}
+.step-tag{
+  display:inline-block;background:var(--rosel);
+  color:var(--burg);font-size:.68rem;font-weight:700;
+  padding:2px 8px;border-radius:4px;margin-top:6px;
+}
+
+/* ══════════════════════════════════════
+   SOLUÇÃO
+══════════════════════════════════════ */
+.section-solucao{padding:56px 0 48px;background:#fff}
+.section-solucao h2{
+  font-size:clamp(1.35rem,5vw,1.9rem);font-weight:800;
+  color:var(--dark);line-height:1.2;margin-bottom:14px;letter-spacing:-.02em;
+}
+.section-solucao p{font-size:.95rem;color:var(--gray);line-height:1.75;margin-bottom:14px}
+
+.protocolo-card{
+  background:#fff;border:1.5px solid var(--rosem);border-radius:var(--radius-lg);
+  padding:22px 18px;margin:24px 0;
+  box-shadow:var(--shadow-md);
+}
+.protocolo-card h3{
+  font-size:.95rem;font-weight:800;color:var(--burg);
+  margin-bottom:16px;display:flex;align-items:center;gap:8px;
+  padding-bottom:12px;border-bottom:1.5px solid var(--rosel);
+}
+.cap-item{
+  display:flex;align-items:flex-start;gap:12px;
+  padding:11px 8px;border-radius:var(--radius-sm);
+  font-size:.9rem;color:var(--dark);line-height:1.5;
+  transition:background .15s;
+}
+.cap-item:hover{background:var(--rosel)}
+.cap-item+.cap-item{border-top:1px solid var(--rosel)}
+.cap-num{
+  background:var(--burg);color:#fff;font-size:.66rem;font-weight:700;
+  padding:3px 7px;border-radius:5px;flex-shrink:0;
+  margin-top:3px;white-space:nowrap;letter-spacing:.02em;
+}
+
+/* ══════════════════════════════════════
+   BÔNUS
+══════════════════════════════════════ */
+.section-bonus{padding:56px 0 48px;background:var(--light)}
+.section-bonus h2{
+  font-size:clamp(1.35rem,5vw,1.9rem);font-weight:800;
+  color:var(--dark);line-height:1.2;margin-bottom:8px;letter-spacing:-.02em;
+}
+.bonus-sub{font-size:.9rem;color:var(--gray);margin-bottom:28px;line-height:1.65}
+
+.bonus-card{
+  background:#fff;border-radius:var(--radius-md);
+  padding:16px;margin-bottom:10px;
+  display:flex;align-items:flex-start;gap:14px;
+  border:1.5px solid transparent;
+  box-shadow:var(--shadow-sm);
+  cursor:pointer;
+  transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s,border-color .2s;
+}
+.bonus-card:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-lg);
+  border-color:var(--rosem);
+}
+.bonus-card:active{transform:translateY(-1px)}
+.bonus-icon-wrap{
+  width:52px;height:52px;min-width:52px;border-radius:var(--radius-sm);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.6rem;flex-shrink:0;
+  transition:transform .3s;
+}
+.bonus-card:hover .bonus-icon-wrap{transform:scale(1.1) rotate(-5deg)}
+.bonus-icon-wrap.g{background:var(--greenl)}
+.bonus-icon-wrap.p{background:var(--rosel)}
+.bonus-icon-wrap.b{background:var(--bluel)}
+.bonus-icon-wrap.y{background:var(--amberl)}
+.bonus-content h3{font-size:.92rem;font-weight:700;color:var(--dark);margin-bottom:4px;line-height:1.3}
+.bonus-content p{font-size:.82rem;color:var(--gray);line-height:1.5;margin-bottom:8px}
+.bonus-footer{display:flex;align-items:center;justify-content:space-between}
+.bonus-valor{
+  display:inline-block;background:var(--green);color:#fff;
+  font-size:.68rem;font-weight:700;padding:2px 9px;border-radius:20px;
+}
+.bonus-formato{
+  font-size:.68rem;color:var(--gray2);font-weight:500;
+  display:flex;align-items:center;gap:3px;
+}
+
+.valor-total{
+  background:linear-gradient(135deg,#FFFBEB,var(--amberl));
+  border:2px solid var(--amberm);
+  border-radius:var(--radius-lg);padding:24px 20px;
+  text-align:center;margin:24px 0;
+  box-shadow:0 4px 20px rgba(251,191,36,.15);
+}
+.valor-total p{font-size:.88rem;color:var(--amber);margin-bottom:4px;font-weight:600}
+.valor-total strong{
+  font-size:2rem;font-weight:900;color:var(--amber);
+  display:block;letter-spacing:-.02em;
+}
+.valor-total em{font-size:.82rem;color:var(--gray);font-style:normal;margin-top:4px;display:block}
+
+/* ══════════════════════════════════════
+   PARA QUEM É
+══════════════════════════════════════ */
+.section-paraquem{padding:56px 0 48px;background:#fff}
+.section-paraquem h2{
+  font-size:clamp(1.35rem,5vw,1.9rem);font-weight:800;
+  color:var(--dark);line-height:1.2;margin-bottom:20px;letter-spacing:-.02em;
+}
+.paraquem-box{
+  border-radius:var(--radius-lg);padding:20px;margin-bottom:20px;
+}
+.paraquem-box.yes{
+  background:linear-gradient(135deg,var(--greenl),#F0FDF4);
+  border:1.5px solid var(--greenm);
+}
+.paraquem-box.no{
+  background:linear-gradient(135deg,#FFF1F2,#FFF5F5);
+  border:1.5px solid #FECDD3;
+}
+.paraquem-title{
+  font-size:.82rem;font-weight:800;text-transform:uppercase;
+  letter-spacing:.08em;margin-bottom:14px;display:flex;align-items:center;gap:6px;
+}
+.paraquem-box.yes .paraquem-title{color:var(--green)}
+.paraquem-box.no .paraquem-title{color:#BE123C}
+.check-item{
+  display:flex;align-items:flex-start;gap:12px;
+  padding:9px 0;font-size:.92rem;color:var(--dark);
+  line-height:1.5;border-bottom:1px solid rgba(0,0,0,.04);
+}
+.check-item:last-child{border-bottom:none;padding-bottom:0}
+.check-item:first-child{padding-top:0}
+.check-ico{font-size:1rem;flex-shrink:0;margin-top:1px}
+
+/* ══════════════════════════════════════
+   DEPOIMENTOS
+══════════════════════════════════════ */
+.section-dep{padding:56px 0 48px;background:var(--rosel)}
+.section-dep h2{
+  font-size:clamp(1.25rem,5vw,1.75rem);font-weight:800;
+  color:var(--dark);line-height:1.2;margin-bottom:24px;
+  letter-spacing:-.02em;text-align:center;
+}
+
+.dep-carousel{position:relative;overflow:hidden}
+.dep-track{
+  display:flex;gap:16px;
+  transition:transform .4s cubic-bezier(.4,0,.2,1);
+}
+.dep-card{
+  background:#fff;border-radius:var(--radius-lg);
+  padding:22px 20px;
+  box-shadow:var(--shadow-md);
+  flex:0 0 100%;
+  opacity:.5;transform:scale(.97);
+  transition:opacity .4s,transform .4s;
+}
+.dep-card.active{opacity:1;transform:scale(1)}
+.dep-stars{color:#FBBF24;font-size:1rem;margin-bottom:10px;letter-spacing:.1em}
+.dep-verified{
+  display:inline-flex;align-items:center;gap:4px;
+  background:var(--greenl);color:var(--green);
+  font-size:.66rem;font-weight:700;
+  padding:2px 8px;border-radius:20px;margin-bottom:10px;
+}
+.dep-text{
+  font-size:.9rem;color:var(--dark);line-height:1.7;
+  margin-bottom:16px;font-style:italic;position:relative;
+  padding-left:14px;
+}
+.dep-text::before{
+  content:'"';position:absolute;left:0;top:-4px;
+  color:var(--rosem);font-size:2rem;font-style:normal;
+  line-height:1;font-weight:900;
+}
+.dep-autor{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--rosel)}
+.dep-avatar{
+  width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--rosel),var(--rosem));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.25rem;flex-shrink:0;
+  border:2px solid var(--rosem);
+}
+.dep-nome{font-size:.88rem;font-weight:700;color:var(--burg)}
+.dep-info{font-size:.73rem;color:var(--gray);margin-top:1px}
+.dep-result{
+  display:inline-flex;align-items:center;gap:4px;
+  background:var(--rosel);color:var(--burg);
+  font-size:.68rem;font-weight:700;
+  padding:2px 8px;border-radius:20px;margin-top:4px;
+}
+
+.dep-nav{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:20px}
+.dep-dots{display:flex;gap:8px}
+.dep-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--rosem);cursor:pointer;
+  transition:all .2s;border:none;padding:0;
+}
+.dep-dot.active{background:var(--burg);transform:scale(1.4);width:16px;border-radius:4px}
+.dep-arrow{
+  width:36px;height:36px;border-radius:50%;
+  background:#fff;border:1.5px solid var(--rosem);
+  font-size:1rem;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .2s,border-color .2s,transform .15s;
+}
+.dep-arrow:hover{background:var(--burg);border-color:var(--burg);color:#fff;transform:scale(1.08)}
+
+/* ══════════════════════════════════════
+   GARANTIA
+══════════════════════════════════════ */
+.section-garantia{padding:56px 0 48px;background:#fff}
+.garantia-box{
+  background:linear-gradient(135deg,var(--greenl),#F0FDF4);
+  border:2px solid var(--greenm);
+  border-radius:var(--radius-xl);padding:36px 24px;text-align:center;
+  box-shadow:0 8px 32px rgba(21,128,61,.12);
+  transition:transform .2s,box-shadow .2s;
+}
+.garantia-box:hover{
+  transform:translateY(-3px);
+  box-shadow:0 14px 40px rgba(21,128,61,.18);
+}
+.garantia-shield{
+  width:80px;height:80px;margin:0 auto 16px;
+  background:linear-gradient(135deg,var(--green),#16A34A);
+  border-radius:50%;display:flex;align-items:center;
+  justify-content:center;font-size:2.2rem;
+  box-shadow:0 8px 24px rgba(21,128,61,.3);
+  animation:shieldPulse 3.5s ease-in-out infinite;
+}
+@keyframes shieldPulse{
+  0%,100%{transform:scale(1);box-shadow:0 8px 24px rgba(21,128,61,.3)}
+  50%{transform:scale(1.05);box-shadow:0 12px 32px rgba(21,128,61,.45),0 0 0 8px rgba(21,128,61,.08)}
+}
+.garantia-box h2{font-size:1.4rem;font-weight:800;color:var(--green);margin-bottom:12px;letter-spacing:-.02em}
+.garantia-box p{font-size:.92rem;color:#166534;line-height:1.75}
+.garantia-box strong{font-weight:800;color:var(--green)}
+
+/* ══════════════════════════════════════
+   PREÇO
+══════════════════════════════════════ */
+.section-preco{
+  padding:60px 0 56px;
+  background:linear-gradient(155deg,var(--burg3),var(--burg2) 50%,var(--burg));
+  position:relative;overflow:hidden;
+}
+.section-preco::before{
+  content:'';position:absolute;top:-80px;left:-80px;
+  width:300px;height:300px;border-radius:50%;
+  background:rgba(255,255,255,.03);
+}
+.section-preco h2{
+  font-size:clamp(1.35rem,5vw,1.9rem);font-weight:800;
+  color:#fff;line-height:1.2;margin-bottom:24px;
+  text-align:center;letter-spacing:-.02em;
+}
+.preco-card{
+  background:#fff;border-radius:var(--radius-xl);
+  padding:28px 24px;box-shadow:var(--shadow-xl);
+  position:relative;overflow:hidden;
+}
+.preco-ribbon{
+  position:absolute;top:16px;right:-28px;
+  background:linear-gradient(135deg,#E74C3C,var(--cta));
+  color:#fff;font-size:.65rem;font-weight:800;
+  padding:5px 36px;
+  transform:rotate(35deg);letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.preco-titulo{
+  font-size:.95rem;font-weight:800;color:var(--burg);
+  margin-bottom:6px;text-align:center;
+}
+.preco-de{
+  text-align:center;font-size:.85rem;
+  color:var(--gray2);text-decoration:line-through;margin-bottom:4px;
+}
+.preco-valor{
+  text-align:center;font-size:3.2rem;font-weight:900;
+  color:var(--dark);line-height:1;
+  margin-bottom:4px;letter-spacing:-.04em;
+}
+.preco-valor span{font-size:1.3rem;vertical-align:top;margin-top:10px;display:inline-block;font-weight:700}
+.preco-parcela{text-align:center;font-size:.83rem;color:var(--gray);margin-bottom:22px}
+.preco-econ{
+  text-align:center;margin-bottom:16px;
+}
+.preco-econ-badge{
+  display:inline-flex;align-items:center;gap:5px;
+  background:var(--greenl);border:1px solid var(--greenm);
+  border-radius:20px;padding:5px 14px;
+  font-size:.8rem;font-weight:700;color:var(--green);
+}
+
+.divider{height:1.5px;background:linear-gradient(90deg,transparent,var(--rosem) 30%,var(--rosem) 70%,transparent);margin:16px 0}
+
+.incluso-list{margin-bottom:22px}
+.incluso-item{
+  display:flex;align-items:center;gap:10px;
+  padding:9px 0;font-size:.88rem;color:var(--dark);
+  border-bottom:1px solid var(--rosel);
+  transition:padding-left .15s;
+}
+.incluso-item:hover{padding-left:4px}
+.incluso-item:last-child{border-bottom:none}
+.incluso-ico{color:var(--green);font-size:.95rem;flex-shrink:0}
+
+.payment-badges{
+  display:flex;align-items:center;justify-content:center;
+  gap:8px;flex-wrap:wrap;margin:14px 0 12px;
+}
+.pay-badge{
+  background:var(--light);border:1px solid #E5E7EB;
+  border-radius:var(--radius-sm);padding:5px 10px;
+  font-size:.7rem;font-weight:700;color:var(--gray);
+  display:flex;align-items:center;gap:4px;
+}
+.preco-nota{text-align:center;font-size:.73rem;color:var(--gray);line-height:1.6}
+
+/* ══════════════════════════════════════
+   FAQ
+══════════════════════════════════════ */
+.section-faq{padding:56px 0 48px;background:var(--light)}
+.section-faq h2{
+  font-size:clamp(1.25rem,5vw,1.75rem);font-weight:800;
+  color:var(--dark);line-height:1.2;margin-bottom:24px;
+  letter-spacing:-.02em;
+}
+.faq-item{
+  background:#fff;border:1.5px solid #E5E7EB;
+  border-radius:var(--radius-md);margin-bottom:8px;
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item:hover{border-color:var(--rosem)}
+.faq-item.open{border-color:var(--rose);box-shadow:0 4px 16px rgba(196,92,130,.1)}
+.faq-q{
+  width:100%;background:none;border:none;
+  padding:16px 18px;text-align:left;cursor:pointer;
+  font-size:.93rem;font-weight:700;color:var(--dark);
+  display:flex;justify-content:space-between;align-items:center;
+  gap:12px;line-height:1.4;font-family:'Inter',sans-serif;
+}
+.faq-q:hover{background:var(--rosel)}
+.faq-icon{
+  width:24px;height:24px;min-width:24px;border-radius:50%;
+  background:var(--rosel);border:none;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--rose);font-size:1rem;
+  transition:background .2s,transform .3s;font-weight:300;
+}
+.faq-item.open .faq-icon{
+  background:var(--burg);color:#fff;
+  transform:rotate(45deg);
+}
+.faq-a{
+  max-height:0;overflow:hidden;
+  transition:max-height .35s ease,padding .35s ease;
+  font-size:.88rem;color:var(--gray);line-height:1.75;
+  padding:0 18px;
+}
+.faq-item.open .faq-a{max-height:300px;padding:0 18px 18px}
+
+/* ══════════════════════════════════════
+   CTA FINAL
+══════════════════════════════════════ */
+.section-cta-final{
+  padding:60px 0 80px;
+  background:linear-gradient(155deg,var(--burg3),var(--burg) 60%,var(--rose));
+  text-align:center;position:relative;overflow:hidden;
+}
+.section-cta-final::before{
+  content:'✨';position:absolute;top:20px;left:10%;
+  font-size:1.5rem;opacity:.15;animation:float1 4s ease-in-out infinite;
+}
+.section-cta-final::after{
+  content:'🌸';position:absolute;bottom:30px;right:10%;
+  font-size:1.5rem;opacity:.15;animation:float2 3.5s ease-in-out infinite;
+}
+@keyframes float1{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-12px) rotate(10deg)}}
+@keyframes float2{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(-8deg)}}
+.section-cta-final h2{
+  font-size:clamp(1.3rem,5.5vw,2rem);font-weight:900;
+  color:#fff;line-height:1.2;margin-bottom:12px;
+  letter-spacing:-.02em;
+}
+.section-cta-final p{
+  font-size:.95rem;color:rgba(255,255,255,.82);
+  line-height:1.7;margin-bottom:28px;
+}
+
+/* ══════════════════════════════════════
+   FOOTER
+══════════════════════════════════════ */
+footer{background:var(--burg3);padding:28px 20px;text-align:center}
+.footer-logo{font-size:1rem;font-weight:800;color:rgba(255,255,255,.85);margin-bottom:8px}
+footer p{font-size:.72rem;color:rgba(255,255,255,.45);line-height:1.75}
+footer a{color:rgba(255,255,255,.7);text-decoration:none;transition:color .2s}
+footer a:hover{color:#fff}
+
+/* ══════════════════════════════════════
+   TOAST
+══════════════════════════════════════ */
+#toast{
+  position:fixed;bottom:90px;left:50%;
+  transform:translateX(-50%) translateY(16px);
+  background:var(--burg);color:#fff;
+  padding:10px 20px;border-radius:var(--radius-sm);
+  font-size:.82rem;font-weight:600;
+  opacity:0;transition:opacity .3s,transform .3s;
+  pointer-events:none;white-space:nowrap;z-index:9998;
+  box-shadow:var(--shadow-md);
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ══════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════ */
+@media(min-width:600px){
+  .dep-track{gap:24px}
+  .btn-cta{font-size:1.1rem;max-width:520px;margin-left:auto;margin-right:auto}
+  .social-bar-inner{gap:28px}
+}
+@media(max-width:480px){
+  .sb-divider{display:none}
+  .hero-pills{gap:6px}
+}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4390441317943688');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=4390441317943688&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<!-- Barra de leitura -->
+<div id="progress-bar" role="progressbar" aria-label="Progresso de leitura"></div>
+
+<!-- Mini header sticky -->
+<div id="mini-header" role="banner" aria-label="Oferta fixada">
+  <div class="mh-left">
+    <div class="mh-dot" aria-hidden="true"></div>
+    <span>Protocolo SOP 21 Dias — Acesso Imediato</span>
+  </div>
+  <a href="https://pay.kiwify.com.br/TYmodcm" aria-label="Comprar por R$38,90">Comprar R$38,90</a>
+</div>
+
+<!-- Toast de feedback -->
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- Notificação de compra recente -->
+<div id="buy-notif" role="status" aria-live="polite" aria-label="Compra recente">
+  <div class="bn-avatar" aria-hidden="true">👩🏽</div>
+  <div class="bn-text">
+    <strong id="bn-name">Fernanda M.</strong>
+    <span id="bn-msg">acabou de comprar o protocolo</span>
+  </div>
+  <button class="bn-close" onclick="document.getElementById('buy-notif').classList.remove('show')" aria-label="Fechar notificação">×</button>
+</div>
+
+
+<!-- ══════ HERO ══════ -->
+<header class="hero">
+  <div class="container">
+    <div class="text-center">
+      <!-- Social proof -->
+      <div class="hero-social-proof" aria-label="Avaliações de clientes">
+        <div class="hero-sp-avatars" aria-hidden="true">
+          <span>👩🏻</span><span>👩🏾</span><span>👩🏼</span><span>👩🏽</span>
+        </div>
+        <div>
+          <div class="hero-sp-stars">★★★★★</div>
+          <div class="hero-sp-text">+1.200 mulheres com SOP</div>
+        </div>
+      </div>
+
+      <span class="hero-badge" aria-label="Produto em destaque">🌸 Protocolo SOP 21 Dias</span>
+    </div>
+
+    <h1>Por Que Mulheres com SOP Não Conseguem Emagrecer — <mark>E o Que Mudar nos Próximos 21 Dias</mark></h1>
+    <p class="hero-sub">O guia anti-inflamatório completo com protocolo de alimentação, suplementação e hábitos para quem tem SOP — em linguagem simples, sem promessas milagrosas.</p>
+
+    <div class="hero-pills" aria-label="Características do produto">
+      <span class="hero-pill">✓ 50+ páginas</span>
+      <span class="hero-pill">✓ 6 bônus inclusos</span>
+      <span class="hero-pill">✓ Acesso vitalício</span>
+      <span class="hero-pill">✓ Funciona no celular</span>
+    </div>
+
+    <div class="hero-price-box" aria-label="Preço do produto">
+      <div class="hero-price-de" aria-label="Preço original">De R$&nbsp;97,00</div>
+      <div class="hero-price-por" aria-label="Preço com desconto"><span>R$&nbsp;</span>38<em>,90</em></div>
+      <div class="hero-price-note">Acesso imediato · Pagamento único · Sem mensalidade</div>
+    </div>
+
+    <a href="https://pay.kiwify.com.br/TYmodcm" class="btn-cta pulse" id="cta-hero" role="button">
+      ✅ Quero o Protocolo Completo Agora
+      <small>Clique e acesse em menos de 1 minuto</small>
+    </a>
+
+    <div class="hero-trust" aria-label="Garantias">
+      <div class="hero-trust-item">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Garantia de 7 dias
+      </div>
+      <div class="hero-trust-item">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        Pagamento 100% seguro
+      </div>
+      <div class="hero-trust-item">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+        60% de desconto hoje
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- ══════ SOCIAL PROOF BAR ══════ -->
+<div class="social-bar" role="complementary" aria-label="Prova social">
+  <div class="container">
+    <div class="social-bar-inner">
+      <div class="sb-item"><span class="icon">⭐</span> 4,9 de 5 estrelas</div>
+      <div class="sb-divider" aria-hidden="true"></div>
+      <div class="sb-item"><span class="icon">👩‍⚕️</span> Material educacional</div>
+      <div class="sb-divider" aria-hidden="true"></div>
+      <div class="sb-item"><span class="icon">⚡</span> Acesso imediato</div>
+      <div class="sb-divider" aria-hidden="true"></div>
+      <div class="sb-item"><span class="icon">🔒</span> Compra segura</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════ COUNTDOWN ══════ -->
+<div class="section-countdown" role="timer" aria-label="Oferta por tempo limitado" aria-live="polite">
+  <div class="container">
+    <div class="countdown-inner">
+      <div class="cd-text">⏰ Oferta válida por:</div>
+      <div class="cd-units">
+        <div class="cd-unit"><span class="cd-num" id="cd-h">00</span><div class="cd-label">horas</div></div>
+        <div class="cd-sep" aria-hidden="true">:</div>
+        <div class="cd-unit"><span class="cd-num" id="cd-m">00</span><div class="cd-label">min</div></div>
+        <div class="cd-sep" aria-hidden="true">:</div>
+        <div class="cd-unit"><span class="cd-num" id="cd-s">00</span><div class="cd-label">seg</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════ DOR — CHECKLIST ══════ -->
+<section class="section-dor" aria-labelledby="dor-heading">
+  <div class="container">
+    <div class="section-label reveal" aria-hidden="true">Você se identifica?</div>
+    <h2 class="reveal d1" id="dor-heading">Marque os sintomas que você reconhece</h2>
+    <p class="intro reveal d2">Clique nos que fazem parte do seu dia a dia. Muitas mulheres nunca perceberam o quanto a SOP afeta tudo ao mesmo tempo.</p>
+
+    <div class="pain-list reveal d2" id="pain-list" role="group" aria-label="Lista de sintomas">
+      <div class="pain-item" onclick="togglePain(this)" role="checkbox" aria-checked="false" tabindex="0" onkeydown="if(event.key===' '||event.key==='Enter'){togglePain(this)}">
+        <div class="pain-dot" aria-hidden="true"></div>
+        <span>Acordo inchada mesmo sem ter comido nada pesado na véspera</span>
+      </div>
+      <div class="pain-item" onclick="togglePain(this)" role="checkbox" aria-checked="false" tabindex="0" onkeydown="if(event.key===' '||event.key==='Enter'){togglePain(this)}">
+        <div class="pain-dot" aria-hidden="true"></div>
+        <span>Faço dieta, faço exercício e a balança não move — ou piora</span>
+      </div>
+      <div class="pain-item" onclick="togglePain(this)" role="checkbox" aria-checked="false" tabindex="0" onkeydown="if(event.key===' '||event.key==='Enter'){togglePain(this)}">
+        <div class="pain-dot" aria-hidden="true"></div>
+        <span>À tarde bate uma vontade de doce que parece impossível resistir</span>
+      </div>
+      <div class="pain-item" onclick="togglePain(this)" role="checkbox" aria-checked="false" tabindex="0" onkeydown="if(event.key===' '||event.key==='Enter'){togglePain(this)}">
+        <div class="pain-dot" aria-hidden="true"></div>
+        <span>Meu ciclo nunca é previsível — nunca sei quando vai vir</span>
+      </div>
+      <div class="pain-item" onclick="togglePain(this)" role="checkbox" aria-checked="false" tabindex="0" onkeydown="if(event.key===' '||event.key==='Enter'){togglePain(this)}">
+        <div class="pain-dot" aria-hidden="true"></div>
+        <span>Durmo 8h e acordo cansada do mesmo jeito</span>
+      </div>
+      <div class="pain-item" onclick="togglePain(this)" role="checkbox" aria-checked="false" tabindex="0" onkeydown="if(event.key===' '||event.key==='Enter'){togglePain(this)}">
+        <div class="pain-dot" aria-hidden="true"></div>
+        <span>Acne que some e volta — especialmente no queixo e mandíbula</span>
+      </div>
+    </div>
+
+    <div class="dor-counter reveal" id="dor-counter" role="status" aria-live="polite">
+      <span class="count-num" id="count-num" aria-label="Número de sintomas marcados">0</span>
+      <div class="count-label">sintoma(s) identificado(s)</div>
+      <div class="count-msg" id="count-msg"></div>
+    </div>
+
+    <div class="dor-destaque reveal d3">
+      <strong>Isso não é fraqueza. É biologia.</strong>
+      A SOP muda como seu corpo processa insulina, produz hormônios e responde ao estresse. Nenhuma dieta genérica foi feita para esse metabolismo — é por isso que o que funciona para outras pessoas não funciona para você.
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ COMO FUNCIONA ══════ -->
+<section class="section-como" aria-labelledby="como-heading">
+  <div class="container">
+    <div class="section-label reveal text-center" aria-hidden="true">Como funciona</div>
+    <h2 class="reveal d1" id="como-heading">Do acesso ao resultado — em 3 passos simples</h2>
+    <p class="como-sub reveal d2">Sem complicação. O protocolo foi desenhado para mulheres com rotina real.</p>
+
+    <div class="steps-grid">
+      <div class="step-item reveal d1">
+        <div class="step-num" aria-hidden="true">1</div>
+        <div class="step-content">
+          <h3>Compre e acesse em menos de 1 minuto</h3>
+          <p>Após o pagamento (Pix, cartão ou boleto), você recebe os arquivos imediatamente por e-mail e pode abrir tudo no celular ou computador.</p>
+          <span class="step-tag">⚡ Acesso imediato</span>
+        </div>
+      </div>
+      <div class="step-item reveal d2">
+        <div class="step-num" aria-hidden="true">2</div>
+        <div class="step-content">
+          <h3>Descubra seu perfil de SOP com o Quiz</h3>
+          <p>O Quiz de Perfil identifica qual tipo de SOP você tem e direciona exatamente quais capítulos do guia priorizar primeiro.</p>
+          <span class="step-tag">🔬 Personalizado para você</span>
+        </div>
+      </div>
+      <div class="step-item reveal d3">
+        <div class="step-num" aria-hidden="true">3</div>
+        <div class="step-content">
+          <h3>Siga o protocolo semana a semana</h3>
+          <p>Com o guia, o diário guiado e a planilha de acompanhamento, você tem tudo que precisa para manter o foco e acompanhar sua evolução real.</p>
+          <span class="step-tag">📊 Resultados visíveis</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ SOLUÇÃO ══════ -->
+<section class="section-solucao" aria-labelledby="solucao-heading">
+  <div class="container">
+    <div class="section-label reveal" aria-hidden="true">A solução</div>
+    <h2 class="reveal d1" id="solucao-heading">Um protocolo criado <span style="color:var(--rose)">especificamente</span> para o metabolismo da SOP</h2>
+    <p class="reveal d2">O <strong>Protocolo SOP 21 Dias</strong> não é mais uma dieta restritiva. É um guia prático baseado nas estratégias anti-inflamatórias e de controle glicêmico que mais geram resultado para mulheres com SOP — organizado dia a dia, em linguagem acessível.</p>
+    <p class="reveal d3">Em 21 dias você aprende a identificar seus gatilhos, montar uma alimentação que funciona pro <em>seu</em> corpo e criar hábitos sustentáveis — sem suplementos caros ou restrições absurdas.</p>
+
+    <div class="protocolo-card reveal d2" aria-label="Conteúdo do guia">
+      <h3>📖 O que você encontra no Guia</h3>
+      <div class="cap-item"><span class="cap-num">Cap. 1</span><span>O que é a SOP de verdade — e por que seu corpo reage diferente ao que você come</span></div>
+      <div class="cap-item"><span class="cap-num">Cap. 2</span><span>Resistência à insulina: o inimigo silencioso que sabota seu emagrecimento</span></div>
+      <div class="cap-item"><span class="cap-num">Cap. 3</span><span>Os andrógenos elevados — causa real da acne, pelos e queda de cabelo</span></div>
+      <div class="cap-item"><span class="cap-num">Cap. 4</span><span>Alimentação anti-inflamatória na prática: o que comer, o que evitar e por quê</span></div>
+      <div class="cap-item"><span class="cap-num">Cap. 5</span><span>Suplementação natural com evidência: Inositol, Vitamina D, Magnésio e Ômega-3</span></div>
+      <div class="cap-item"><span class="cap-num">Cap. 6</span><span>Exercício que ajuda (e o que piora) — o protocolo ideal para SOP</span></div>
+      <div class="cap-item"><span class="cap-num">Cap. 7</span><span>Sono, cortisol e estresse: o trio que desequilibra seus hormônios toda semana</span></div>
+      <div class="cap-item"><span class="cap-num">Cap. 8</span><span>Saúde intestinal e SOP — a conexão que ninguém te contou</span></div>
+      <div class="cap-item"><span class="cap-num">Cap. 9</span><span>Os 21 dias na prática: semana a semana, hábito por hábito</span></div>
+      <div class="cap-item"><span class="cap-num">Cap. 10</span><span>Exames essenciais que toda mulher com SOP precisa pedir</span></div>
+    </div>
+
+    <a href="https://pay.kiwify.com.br/TYmodcm" class="btn-cta reveal d3" role="button">
+      🌸 Quero Começar Meu Protocolo de 21 Dias
+      <small>Por apenas R$38,90 · Acesso imediato</small>
+    </a>
+  </div>
+</section>
+
+
+<!-- ══════ BÔNUS ══════ -->
+<section class="section-bonus" aria-labelledby="bonus-heading">
+  <div class="container">
+    <div class="section-label reveal" aria-hidden="true">Inclusos no pacote</div>
+    <h2 class="reveal d1" id="bonus-heading">🎁 6 Bônus que acompanham o Guia</h2>
+    <p class="bonus-sub reveal d2">Você recebe tudo que precisa para acompanhar sua evolução e personalizar o protocolo ao seu perfil.</p>
+
+    <div class="bonus-card reveal d1" onclick="showToast('📊 Tracker incluído no pacote!')" role="article" aria-label="Bônus: Tracker SOP">
+      <div class="bonus-icon-wrap g" aria-hidden="true">📊</div>
+      <div class="bonus-content">
+        <h3>Tracker SOP 21 Dias</h3>
+        <p>Dashboard automático para acompanhar peso, sono, energia, humor e sintomas — veja sua evolução semana a semana sem fazer nenhuma conta.</p>
+        <div class="bonus-footer">
+          <span class="bonus-valor">Valor: R$17</span>
+          <span class="bonus-formato">📎 Planilha Excel</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bonus-card reveal d2" onclick="showToast('📔 Diário Guiado incluído!')" role="article" aria-label="Bônus: Diário Guiado">
+      <div class="bonus-icon-wrap p" aria-hidden="true">📔</div>
+      <div class="bonus-content">
+        <h3>Diário Guiado 21 Dias</h3>
+        <p>Perguntas guiadas para cada dia do protocolo — ajuda a reconhecer padrões emocionais e físicos ao longo das semanas.</p>
+        <div class="bonus-footer">
+          <span class="bonus-valor">Valor: R$17</span>
+          <span class="bonus-formato">📄 PDF imprimível</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bonus-card reveal d1" onclick="showToast('🔬 Quiz de Perfil incluído!')" role="article" aria-label="Bônus: Quiz de Perfil">
+      <div class="bonus-icon-wrap b" aria-hidden="true">🔬</div>
+      <div class="bonus-content">
+        <h3>Quiz de Perfil SOP</h3>
+        <p>Descubra qual tipo de SOP você tem e receba um plano de prioridades personalizado para o seu perfil específico.</p>
+        <div class="bonus-footer">
+          <span class="bonus-valor">Valor: R$17</span>
+          <span class="bonus-formato">🌐 App no navegador</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bonus-card reveal d2" onclick="showToast('🧮 Calculadora incluída!')" role="article" aria-label="Bônus: Calculadora de Metas">
+      <div class="bonus-icon-wrap g" aria-hidden="true">🧮</div>
+      <div class="bonus-content">
+        <h3>Calculadora de Metas SOP</h3>
+        <p>Metas personalizadas de proteína, hidratação, calorias e sono com base no seu perfil. Inclui análise de HOMA-IR.</p>
+        <div class="bonus-footer">
+          <span class="bonus-valor">Valor: R$17</span>
+          <span class="bonus-formato">🌐 App no navegador</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bonus-card reveal d1" onclick="showToast('🍽️ Cardápio incluído!')" role="article" aria-label="Bônus: Cardápio por Tipo">
+      <div class="bonus-icon-wrap y" aria-hidden="true">🍽️</div>
+      <div class="bonus-content">
+        <h3>Cardápio por Tipo de SOP</h3>
+        <p>Cardápios semanais anti-inflamatórios adaptados para cada perfil de SOP — com substituições práticas e lista de compras.</p>
+        <div class="bonus-footer">
+          <span class="bonus-valor">Valor: R$17</span>
+          <span class="bonus-formato">📄 PDF imprimível</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bonus-card reveal d2" onclick="showToast('🏅 Certificado incluído!')" role="article" aria-label="Bônus: Certificado de Conclusão">
+      <div class="bonus-icon-wrap p" aria-hidden="true">🏅</div>
+      <div class="bonus-content">
+        <h3>Certificado de Conclusão</h3>
+        <p>Ao concluir os 21 dias, você recebe seu certificado personalizado — um símbolo do seu comprometimento com sua saúde hormonal.</p>
+        <div class="bonus-footer">
+          <span class="bonus-valor">Valor: R$17</span>
+          <span class="bonus-formato">📄 PDF personalizado</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="valor-total reveal d2" aria-label="Valor total do pacote">
+      <p>Valor total do pacote completo</p>
+      <strong id="valor-counter" aria-label="R$ 149,00">R$ 0</strong>
+      <em>Hoje por apenas R$38,90 — pagamento único, sem mensalidade</em>
+    </div>
+
+    <a href="https://pay.kiwify.com.br/TYmodcm" class="btn-cta reveal d3" role="button">
+      ✅ Quero o Pacote Completo por R$38,90
+      <small>Acesso imediato após o pagamento</small>
+    </a>
+  </div>
+</section>
+
+
+<!-- ══════ PARA QUEM É ══════ -->
+<section class="section-paraquem" aria-labelledby="paraquem-heading">
+  <div class="container">
+    <div class="section-label reveal" aria-hidden="true">Público ideal</div>
+    <h2 class="reveal d1" id="paraquem-heading">Este protocolo é para você?</h2>
+
+    <div class="paraquem-box yes reveal d1" aria-label="Para quem é indicado">
+      <div class="paraquem-title">✅ É para você se…</div>
+      <div class="check-item"><span class="check-ico" aria-hidden="true">🌸</span><span>Você foi diagnosticada com SOP ou suspeita ter a condição</span></div>
+      <div class="check-item"><span class="check-ico" aria-hidden="true">🌸</span><span>Está cansada de dietas que não respeitam o seu metabolismo</span></div>
+      <div class="check-item"><span class="check-ico" aria-hidden="true">🌸</span><span>Quer entender o que acontece no seu corpo — não só tratar sintomas</span></div>
+      <div class="check-item"><span class="check-ico" aria-hidden="true">🌸</span><span>Busca um protocolo prático, dia a dia, sem precisar de nutricionista agora</span></div>
+      <div class="check-item"><span class="check-ico" aria-hidden="true">🌸</span><span>Quer acompanhar sua evolução de forma organizada e visual</span></div>
+      <div class="check-item"><span class="check-ico" aria-hidden="true">🌸</span><span>Está disposta a dedicar 21 dias para construir uma base sólida de hábitos</span></div>
+    </div>
+
+    <div class="paraquem-box no reveal d2" aria-label="Para quem não é indicado">
+      <div class="paraquem-title">❌ Não é para você se…</div>
+      <div class="check-item"><span class="check-ico" aria-hidden="true">❌</span><span>Você busca uma cura milagrosa em 7 dias sem mudança de hábitos</span></div>
+      <div class="check-item"><span class="check-ico" aria-hidden="true">❌</span><span>Quer substituir totalmente o acompanhamento médico — este guia é educacional e complementar</span></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ DEPOIMENTOS ══════ -->
+<section class="section-dep" aria-labelledby="dep-heading">
+  <div class="container">
+    <div class="section-label reveal text-center" aria-hidden="true">Depoimentos reais</div>
+    <h2 class="text-center reveal d1" id="dep-heading">💬 O que outras mulheres dizem</h2>
+
+    <div class="dep-carousel reveal d2" aria-label="Carrossel de depoimentos" role="region">
+      <div class="dep-track" id="dep-track">
+        <div class="dep-card active" role="article">
+          <div class="dep-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+          <div class="dep-verified">✓ Compra verificada</div>
+          <p class="dep-text">Nunca tinha entendido o que a resistência à insulina fazia no meu corpo. Depois do capítulo 2 ficou tudo claro. Em 3 semanas meu inchaço abdominal reduziu visivelmente e minha energia voltou.</p>
+          <div class="dep-autor">
+            <div class="dep-avatar" aria-hidden="true">👩🏽</div>
+            <div>
+              <div class="dep-nome">Mariana S.</div>
+              <div class="dep-info">29 anos · São Paulo · SOP há 4 anos</div>
+              <div class="dep-result">📉 Inchaço reduzido em 3 semanas</div>
+            </div>
+          </div>
+        </div>
+        <div class="dep-card" role="article">
+          <div class="dep-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+          <div class="dep-verified">✓ Compra verificada</div>
+          <p class="dep-text">O quiz de perfil foi o que mais me surpreendeu. Descobri que tenho SOP hiperandrogênica e fui direto para os capítulos certos. A acne no queixo melhorou bastante depois que ajustei a alimentação.</p>
+          <div class="dep-autor">
+            <div class="dep-avatar" aria-hidden="true">👩🏻</div>
+            <div>
+              <div class="dep-nome">Juliana R.</div>
+              <div class="dep-info">34 anos · Belo Horizonte · Ciclo irregular há 6 anos</div>
+              <div class="dep-result">✨ Acne no queixo melhorou</div>
+            </div>
+          </div>
+        </div>
+        <div class="dep-card" role="article">
+          <div class="dep-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+          <div class="dep-verified">✓ Compra verificada</div>
+          <p class="dep-text">A planilha de acompanhamento foi um diferencial enorme. Pela primeira vez consegui ver com clareza como meu humor e energia mudavam dependendo do que eu comia. Me ajudou a manter o protocolo até o final.</p>
+          <div class="dep-autor">
+            <div class="dep-avatar" aria-hidden="true">👩🏾</div>
+            <div>
+              <div class="dep-nome">Camila F.</div>
+              <div class="dep-info">26 anos · Recife · Diagnosticada recentemente</div>
+              <div class="dep-result">💪 Completou os 21 dias</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dep-nav">
+        <button class="dep-arrow" onclick="prevSlide()" aria-label="Depoimento anterior">←</button>
+        <div class="dep-dots" id="dep-dots" role="tablist">
+          <button class="dep-dot active" onclick="goToSlide(0)" aria-label="Depoimento 1" role="tab" aria-selected="true"></button>
+          <button class="dep-dot" onclick="goToSlide(1)" aria-label="Depoimento 2" role="tab" aria-selected="false"></button>
+          <button class="dep-dot" onclick="goToSlide(2)" aria-label="Depoimento 3" role="tab" aria-selected="false"></button>
+        </div>
+        <button class="dep-arrow" onclick="nextSlide()" aria-label="Próximo depoimento">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ GARANTIA ══════ -->
+<section class="section-garantia" aria-labelledby="garantia-heading">
+  <div class="container">
+    <div class="garantia-box reveal-scale">
+      <div class="garantia-shield" aria-hidden="true">🛡️</div>
+      <h2 id="garantia-heading">Garantia Incondicional de 7 Dias</h2>
+      <p>Se dentro de 7 dias você não ficar satisfeita — <strong>por qualquer motivo</strong> — basta enviar um e-mail e devolvemos <strong>100% do seu dinheiro</strong>, sem perguntas, sem burocracia. O risco é completamente nosso.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ PREÇO ══════ -->
+<section class="section-preco" aria-labelledby="preco-heading">
+  <div class="container">
+    <h2 id="preco-heading">Tudo isso por menos do que uma consulta</h2>
+    <div class="preco-card reveal-scale" role="region" aria-label="Detalhes do preço">
+      <div class="preco-ribbon" aria-hidden="true">60% OFF</div>
+      <div class="preco-titulo">🌸 Protocolo SOP 21 Dias — Pacote Completo</div>
+      <div class="preco-de" aria-label="Preço original: R$ 97,00">De R$ 97,00</div>
+      <div class="preco-valor" aria-label="Preço com desconto: R$ 38,90"><span>R$&nbsp;</span>38,90</div>
+      <div class="preco-parcela">Pagamento único · Sem mensalidade · Sem renovação</div>
+      <div class="preco-econ">
+        <span class="preco-econ-badge">🎉 Você economiza R$58,10 hoje</span>
+      </div>
+      <div class="divider" aria-hidden="true"></div>
+
+      <div class="incluso-list" role="list" aria-label="O que está incluído">
+        <div class="incluso-item" role="listitem"><span class="incluso-ico" aria-hidden="true">✅</span> Guia Protocolo SOP 21 Dias (50+ páginas)</div>
+        <div class="incluso-item" role="listitem"><span class="incluso-ico" aria-hidden="true">✅</span> Tracker SOP 21 Dias (planilha)</div>
+        <div class="incluso-item" role="listitem"><span class="incluso-ico" aria-hidden="true">✅</span> Diário Guiado 21 Dias (PDF)</div>
+        <div class="incluso-item" role="listitem"><span class="incluso-ico" aria-hidden="true">✅</span> Quiz de Perfil SOP</div>
+        <div class="incluso-item" role="listitem"><span class="incluso-ico" aria-hidden="true">✅</span> Calculadora de Metas SOP</div>
+        <div class="incluso-item" role="listitem"><span class="incluso-ico" aria-hidden="true">✅</span> Cardápio por Tipo de SOP</div>
+        <div class="incluso-item" role="listitem"><span class="incluso-ico" aria-hidden="true">✅</span> Certificado de Conclusão</div>
+        <div class="incluso-item" role="listitem"><span class="incluso-ico" aria-hidden="true">✅</span> Garantia incondicional de 7 dias</div>
+        <div class="incluso-item" role="listitem"><span class="incluso-ico" aria-hidden="true">✅</span> Acesso vitalício — seus arquivos para sempre</div>
+      </div>
+
+      <a href="https://pay.kiwify.com.br/TYmodcm" class="btn-cta pulse" role="button" aria-label="Comprar Protocolo SOP 21 Dias por R$38,90">
+        ✅ Quero Começar Agora por R$38,90
+        <small>Acesso imediato · Pix, cartão ou boleto</small>
+      </a>
+
+      <div class="payment-badges" aria-label="Formas de pagamento aceitas">
+        <div class="pay-badge">💳 Cartão</div>
+        <div class="pay-badge">📱 Pix</div>
+        <div class="pay-badge">📄 Boleto</div>
+        <div class="pay-badge">🔒 SSL</div>
+      </div>
+
+      <p class="preco-nota">🔒 Pagamento 100% seguro via Kiwify · Você recebe os arquivos imediatamente após a confirmação do pagamento</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ FAQ ══════ -->
+<section class="section-faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <div class="section-label reveal" aria-hidden="true">Dúvidas comuns</div>
+    <h2 class="reveal d1" id="faq-heading">Perguntas frequentes</h2>
+
+    <div class="faq-item reveal d1">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Quanto tempo tenho acesso ao material?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-a" role="region">O acesso é vitalício. Você faz o download dos arquivos logo após o pagamento e eles ficam com você para sempre — no celular, computador ou onde quiser.</div>
+    </div>
+
+    <div class="faq-item reveal d2">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Este guia substitui o acompanhamento médico?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-a" role="region">Não. O Protocolo SOP 21 Dias é um material educacional e de suporte à mudança de hábitos. Ele não substitui consulta com ginecologista, endocrinologista ou nutricionista. É um excelente complemento ao acompanhamento profissional.</div>
+    </div>
+
+    <div class="faq-item reveal d3">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Funciona para quem não foi diagnosticada oficialmente?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-a" role="region">Sim. O protocolo anti-inflamatório beneficia qualquer mulher que suspeita ter SOP ou que apresenta sintomas como ciclo irregular, resistência à insulina, inchaço e fadiga — mesmo sem diagnóstico formal.</div>
+    </div>
+
+    <div class="faq-item reveal d1">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Funciona bem no celular?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-a" role="region">Sim. O PDF pode ser lido em qualquer celular. O quiz e a calculadora abrem direto no navegador sem instalar nada. A planilha funciona no Excel ou Google Planilhas, ambos gratuitos.</div>
+    </div>
+
+    <div class="faq-item reveal d2">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Posso pagar com Pix?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-a" role="region">Sim. A plataforma aceita Pix (aprovação imediata), cartão de crédito e boleto. O acesso é liberado assim que o pagamento é confirmado.</div>
+    </div>
+
+    <div class="faq-item reveal d3">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        E se eu não gostar? Tenho como pedir reembolso?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-a" role="region">Sim, sem problema nenhum. Temos garantia incondicional de 7 dias. Basta enviar um e-mail dentro desse prazo e devolvemos 100% do seu investimento — sem perguntas, sem burocracia.</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ CTA FINAL ══════ -->
+<section class="section-cta-final" aria-labelledby="cta-final-heading">
+  <div class="container">
+    <h2 class="reveal" id="cta-final-heading">Você já sabe que a SOP não vai embora sozinha.<br>O que muda são os hábitos que você constrói.</h2>
+    <p class="reveal d2">21 dias de protocolo podem ser o começo de uma relação completamente diferente com o seu corpo. Menos inchaço. Mais energia. Ciclo mais previsível. Isso começa hoje.</p>
+    <a href="https://pay.kiwify.com.br/TYmodcm" class="btn-cta pulse reveal d3" role="button" style="max-width:500px;margin:0 auto" aria-label="Comprar e começar o protocolo agora">
+      🌸 Quero Começar Meu Protocolo de 21 Dias
+      <small>Acesso imediato · Garantia de 7 dias · R$38,90</small>
+    </a>
+    <p class="reveal d4" style="margin-top:20px;font-size:.76rem;color:rgba(255,255,255,.5)">
+      🔒 Pagamento seguro &nbsp;·&nbsp; 🛡️ Garantia de 7 dias &nbsp;·&nbsp; 📲 Acesso imediato &nbsp;·&nbsp; ♾️ Acesso vitalício
+    </p>
+  </div>
+</section>
+
+<footer role="contentinfo">
+  <div class="footer-logo">🌸 Protocolo SOP 21 Dias</div>
+  <p>
+    Material educacional · Não substitui orientação médica<br>
+    <a href="https://pay.kiwify.com.br/TYmodcm" aria-label="Comprar o protocolo agora">Comprar agora</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:contato@protocolosop.com.br">Contato</a>
+  </p>
+</footer>
+
+<!-- Sticky bar mobile -->
+<div id="sticky-bar" role="complementary" aria-label="Oferta disponível">
+  <a href="https://pay.kiwify.com.br/TYmodcm" role="button" aria-label="Comprar o protocolo por R$38,90">✅ Quero o Protocolo por R$38,90</a>
+  <p>🛡️ Garantia de 7 dias · ⚡ Acesso imediato</p>
+</div>
+
+
+<script>
+/* ── BARRA DE LEITURA ── */
+const progressBar = document.getElementById('progress-bar');
+window.addEventListener('scroll', () => {
+  const total = document.documentElement.scrollHeight - window.innerHeight;
+  progressBar.style.width = Math.min(100, (window.scrollY / total) * 100) + '%';
+}, { passive: true });
+
+/* ── MINI HEADER + STICKY BAR ── */
+const miniHeader = document.getElementById('mini-header');
+const stickyBar  = document.getElementById('sticky-bar');
+let headerShown  = false;
+
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  if (y > 280 && !headerShown) {
+    miniHeader.classList.add('visible');
+    stickyBar.style.display = 'block';
+    requestAnimationFrame(() => stickyBar.classList.add('visible'));
+    headerShown = true;
+  } else if (y <= 280 && headerShown) {
+    miniHeader.classList.remove('visible');
+    stickyBar.classList.remove('visible');
+    headerShown = false;
+  }
+}, { passive: true });
+
+/* ── SCROLL REVEAL ── */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal, .reveal-left, .reveal-scale').forEach(el => observer.observe(el));
+
+/* ── CHECKLIST DE SINTOMAS ── */
+const msgs = [
+  '',
+  'Já é 1 sinal — sua atenção está no lugar certo.',
+  'Com 2 sintomas, seu corpo está pedindo atenção.',
+  '3 sintomas já indicam um padrão de SOP. O protocolo pode ajudar.',
+  '4 sintomas — esse é exatamente o perfil que o protocolo foi feito para atender.',
+  '5 sintomas. Sua SOP está impactando sua qualidade de vida. É hora de agir.',
+  '6 de 6 — você está no lugar certo. Este protocolo foi feito para você. 🌸'
+];
+function togglePain(el) {
+  const isChecked = el.classList.toggle('checked');
+  el.setAttribute('aria-checked', isChecked ? 'true' : 'false');
+  const checked = document.querySelectorAll('.pain-item.checked').length;
+  const counter = document.getElementById('dor-counter');
+  document.getElementById('count-num').textContent = checked;
+  document.getElementById('count-msg').textContent  = msgs[checked] || '';
+  if (checked > 0) { counter.style.display = 'block'; counter.classList.add('visible'); }
+  else { counter.style.display = 'none'; counter.classList.remove('visible'); }
+}
+
+/* ── COUNTDOWN ── */
+(function() {
+  // Verifica se já tem timer salvo na sessão
+  let end = sessionStorage.getItem('sop_cd_end');
+  if (!end) {
+    end = Date.now() + (7 * 3600 + 23 * 60 + 47) * 1000;
+    sessionStorage.setItem('sop_cd_end', end);
+  }
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function tick() {
+    const diff = Math.max(0, end - Date.now());
+    const h = Math.floor(diff / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('cd-h').textContent = pad(h);
+    document.getElementById('cd-m').textContent = pad(m);
+    document.getElementById('cd-s').textContent = pad(s);
+    if (diff > 0) setTimeout(tick, 1000);
+  }
+  tick();
+})();
+
+/* ── CONTADOR DE VALOR ANIMADO ── */
+let valorAnimated = false;
+const valorEl = document.getElementById('valor-counter');
+const valorObs = new IntersectionObserver((entries) => {
+  if (entries[0].isIntersecting && !valorAnimated) {
+    valorAnimated = true;
+    let current = 0, target = 149, step = Math.ceil(target / 50);
+    const iv = setInterval(() => {
+      current = Math.min(current + step, target);
+      valorEl.textContent = 'R$ ' + current;
+      if (current >= target) { clearInterval(iv); valorEl.textContent = 'R$ 149,00'; }
+    }, 25);
+  }
+}, { threshold: 0.5 });
+if (valorEl) valorObs.observe(valorEl);
+
+/* ── RIPPLE NOS BOTÕES ── */
+document.querySelectorAll('.btn-cta').forEach(btn => {
+  btn.addEventListener('click', function(e) {
+    const rect = this.getBoundingClientRect();
+    const size = Math.max(rect.width, rect.height);
+    const ripple = document.createElement('span');
+    ripple.className = 'ripple';
+    ripple.style.cssText = `width:${size}px;height:${size}px;left:${e.clientX-rect.left-size/2}px;top:${e.clientY-rect.top-size/2}px`;
+    this.appendChild(ripple);
+    setTimeout(() => ripple.remove(), 600);
+  });
+});
+
+/* ── CARROSSEL ── */
+let cur = 0;
+const cards = document.querySelectorAll('.dep-card');
+const dots  = document.querySelectorAll('.dep-dot');
+const track = document.getElementById('dep-track');
+
+function goToSlide(n) {
+  cards[cur].classList.remove('active');
+  dots[cur].classList.remove('active');
+  dots[cur].setAttribute('aria-selected', 'false');
+  cur = (n + cards.length) % cards.length;
+  cards[cur].classList.add('active');
+  dots[cur].classList.add('active');
+  dots[cur].setAttribute('aria-selected', 'true');
+  track.style.transform = `translateX(calc(-${cur * 100}% - ${cur * 16}px))`;
+}
+function nextSlide() { goToSlide(cur + 1); }
+function prevSlide() { goToSlide(cur - 1); }
+let autoSlide = setInterval(nextSlide, 5000);
+
+// Swipe
+let touchX = 0;
+track.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; clearInterval(autoSlide); }, { passive: true });
+track.addEventListener('touchend', e => {
+  const dx = touchX - e.changedTouches[0].clientX;
+  if (Math.abs(dx) > 40) { dx > 0 ? nextSlide() : prevSlide(); }
+  autoSlide = setInterval(nextSlide, 5000);
+}, { passive: true });
+
+/* ── FAQ ── */
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.toggle('open');
+  btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  const icon = btn.querySelector('.faq-icon');
+  if (icon) icon.textContent = isOpen ? '×' : '+';
+}
+
+/* ── TOAST ── */
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2500);
+}
+
+/* ── NOTIFICAÇÃO DE COMPRA ── */
+const buyers = [
+  ['Amanda C.', 'São Paulo', '👩🏻'],
+  ['Beatriz M.', 'Rio de Janeiro', '👩🏾'],
+  ['Carolina F.', 'Curitiba', '👩🏽'],
+  ['Daniela S.', 'Florianópolis', '👩🏼'],
+  ['Eduarda P.', 'Porto Alegre', '👩🏻'],
+  ['Fernanda R.', 'Brasília', '👩🏾'],
+  ['Gabriela T.', 'Salvador', '👩🏽'],
+  ['Helena L.', 'Fortaleza', '👩🏼'],
+];
+const times = ['agora mesmo', 'há 2 minutos', 'há 5 minutos', 'há 8 minutos', 'há 12 minutos'];
+
+function showBuyNotif() {
+  const b = buyers[Math.floor(Math.random() * buyers.length)];
+  const t = times[Math.floor(Math.random() * times.length)];
+  const notif = document.getElementById('buy-notif');
+  notif.querySelector('.bn-avatar').textContent = b[2];
+  document.getElementById('bn-name').textContent = b[0] + ' (' + b[1] + ')';
+  document.getElementById('bn-msg').textContent = 'comprou o protocolo ' + t;
+  notif.classList.add('show');
+  setTimeout(() => notif.classList.remove('show'), 4000);
+}
+
+// Aparece depois de 6s, depois a cada 20-35s
+setTimeout(() => {
+  showBuyNotif();
+  setInterval(showBuyNotif, 28000 + Math.random() * 7000);
+}, 6000);
+
+// Meta Pixel — InitiateCheckout em todos os botões de compra
+document.querySelectorAll('a[href*="kiwify.com.br"]').forEach(function(el) {
+  el.addEventListener('click', function() {
+    if (typeof fbq !== 'undefined') {
+      fbq('track', 'InitiateCheckout', {value: 38.90, currency: 'BRL'});
+    }
+  });
+});
+</script>
+</body>
+</html>
